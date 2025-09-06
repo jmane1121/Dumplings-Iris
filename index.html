@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dumpling Iris - Dark Kitchen</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header con navegación fija -->
+<header id="header">
+  <div class="container nav-container">
+    <a href="#" class="logo">
+      <i class="fas fa-bowl-food"></i>
+      <span class="logo-text">Dumpling Iris</span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#home">Inicio</a></li>
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#about">Historia</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+  </div>
+
+  <!-- Gato centrado en header -->
+  <img src="gato.gif" alt="Gato caminando" class="cat-header">
+</header>
+
+    <!-- Carrusel -->
+    <section id="home" class="hero-carousel">
+      <div class="carousel-container">
+        <div class="carousel-slides">
+          <div class="carousel-slide active">
+            <div class="slide-content">
+              <h1>Dumplings de Res</h1>
+              <p>Delicioso relleno de carne de res con especias orientales</p>
+              <a href="#menu" class="btn">Ordenar Ahora</a>
+            </div>
+            <div class="slide-image">
+              <img
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=80"
+                alt="Dumplings de Res"
+              />
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <div class="slide-content">
+              <h1>Dumplings de Nutella</h1>
+              <p>El perfecto: dulce, suave e irresistible</p>
+              <a href="#menu" class="btn">Ordenar</a>
+            </div>
+            <div class="slide-image">
+              <img
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=80"
+                alt="Dumplings de Nutella"
+              />
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <div class="slide-content">
+              <h1>Dumplings Vegetarianos</h1>
+              <p>El dumpling perfecto para Vegetarianos</p>
+              <a href="#menu" class="btn">Ordenar</a>
+            </div>
+            <div class="slide-image">
+              <img
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=80"
+                alt="Dumplings de Nutella"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Controles -->
+        <div class="carousel-controls">
+          <button class="carousel-prev">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="carousel-next">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <!-- Indicadores -->
+        <div class="carousel-indicators">
+          <span class="indicator active" data-slide="0"></span>
+          <span class="indicator" data-slide="1"></span>
+          <span class="indicator" data-slide="2"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menú -->
+    <section id="menu">
+      <div class="container">
+        <div class="section-title">
+          <h2>Nuestro Menú</h2>
+          <p>Deliciosas opciones para todos los gustos</p>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=80"
+                alt="Dumplings de Res"
+              />
+            </div>
+            <div class="menu-content">
+              <h3>Dumplings de Res</h3>
+              <p>
+                Exquisitos dumplings rellenos de carne de res sazonada con
+                especias orientales. Acompañados de arroz frito.
+              </p>
+              <span class="price">$12.99</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=80"
+                alt="Dumplings Vegetarianos"
+              />
+            </div>
+            <div class="menu-content">
+              <h3>Dumplings Vegetarianos</h3>
+              <p>
+                Deliciosa opción vegetariana con relleno de verduras frescas y
+                tofu. Acompañados de arroz frito.
+              </p>
+              <span class="price">$11.99</span>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-img">
+              <img
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=80"
+                alt="Dumplings de Nutella"
+              />
+            </div>
+            <div class="menu-content">
+              <h3>Dumplings de Nutella</h3>
+              <p>
+                Irresistible postre: dumplings rellenos de Nutella, acompañados
+                de plátano caramelizado o fresas frescas.
+              </p>
+              <span class="price">$9.99</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-title">
+          <h2>Historia de los Dumplings</h2>
+          <p>Una tradición milenaria</p>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <h3>Orígenes y Evolución</h3>
+            <p>
+              Los dumplings tienen una historia que se remonta a más de 1,800
+              años, originarios de China durante la dinastía Han.
+            </p>
+            <p>
+              Con el tiempo, se extendieron por todo el mundo, adaptándose a
+              ingredientes y gustos locales.
+            </p>
+            <p>
+              En Dumpling Delights, honramos esta tradición milenaria mientras
+              incorporamos sabores modernos e innovadores.
+            </p>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=80"
+              alt="Historia de los Dumplings"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Dumpling Delights</h3>
+            <p>
+              Dark Kitchen especializada en dumplings gourmet. Pedidos online
+              con entrega a domicilio.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Horario</h3>
+            <p>Lunes a Viernes: 11:00 - 22:00</p>
+            <p>Sábados y Domingos: 12:00 - 23:00</p>
+          </div>
+          <div class="footer-section">
+            <h3>Contacto</h3>
+            <p><i class="fas fa-phone"></i> +34 912 345 678</p>
+            <p><i class="fas fa-envelope"></i> info@dumplingdelights.com</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2025 Dumpling Iris. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
